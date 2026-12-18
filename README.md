@@ -127,8 +127,8 @@ credentials:
 `release.yml` builds the program for Linux and macOS, amd64 and arm64, and publishes
 `<program>_X.Y.Z_<os>_<arch>.tar.gz` and `checksums.txt`, with the changelog section as
 the release notes. A tag without a changelog section fails. To publish on another forge,
-add a workflow next to `release.yml`, such as `release-gitlab.yml`, that publishes the
-same files.
+add its release pipeline, such as a job in `.gitlab-ci.yml`, that runs the same checks and
+publishes the same files.
 
 ## 7. List it
 
