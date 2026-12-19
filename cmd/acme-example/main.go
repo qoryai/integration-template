@@ -102,7 +102,7 @@ func describe(args []string, stdout io.Writer) error {
 
 // credential reads the token and prints the gateway's credential document, nothing else
 // on standard output. The settings are one document, the only input besides the
-// argument, so a machine and a control plane hand them in the same way; `--` ends the
+// argument, so a machine and Qory Apiary hand them in the same way; `--` ends the
 // flags, so the argument is never read as one. A flag it does not know is an error of
 // one line, like any other. ctx ends on an interrupt, and an interrupted role prints
 // no answer; a role that mints its token from a system's API passes ctx to the request.
