@@ -41,6 +41,7 @@ programs Qory publishes
 | Program name | the directory `cmd/acme-example/`, the `program` constant in `main.go`, `program:` in `.github/workflows/release.yml`, `/acme-example` in `.gitignore` (a test fails until all four match) |
 | Description | `description.json`: `name`, `title`, `description`, `settings`, the credential role's `argument` and `hosts`; add `domains` if the integration serves only some domains |
 | Host, paths, placeholder | `credential.go`: `Host`, `Uses`, `Placeholders` |
+| Values the tests expect | `example_test.go` and `cmd/acme-example/main_test.go`: the name, domains, argument, host, paths and placeholder |
 | README | this file; a test checks the blocks under *5. Declare and use it* |
 | Changelog | `CHANGELOG.md`: start over with an `[Unreleased]` section; versions start at 0.1.0 |
 | Template-only files | `CLA.md`, `CONTRIBUTING.md`, `SECURITY.md`: delete or replace |
