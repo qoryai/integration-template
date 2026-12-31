@@ -77,7 +77,7 @@ More: [Writing an integration](https://github.com/qoryai/integrations/blob/v0.3.
 ## 4. Test
 
 ```sh
-mise install        # Go 1.27.1
+mise install        # Go 1.27.5
 go test ./...
 ```
 

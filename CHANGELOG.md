@@ -9,6 +9,16 @@ which starts over.
 
 ## [Unreleased]
 
+### Changed
+
+- `mise.toml` and the `toolchain` line of `go.mod` select Go 1.27.5, up from 1.27.1, for
+  local builds and for releases. It fixes GO-2026-7038, excessive memory use when
+  `encoding/json` decodes, which the example reaches. The `go` line stays at 1.27.1,
+  because the shared CI workflow at `@v0.3.0` runs Go 1.27.2.
+- Build with `golang.org/x/text` v0.45.0, up from v0.14.0. It fixes GO-2026-5970, an
+  infinite loop in `unicode/norm`, and GO-2026-6629, a panic in `secure/precis`; the
+  template imports neither package.
+
 ## [0.1.0] - 2026-10-12
 
 ### Added

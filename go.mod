@@ -1,11 +1,15 @@
 module github.com/qoryai/integration-template
 
+// The shared CI, qoryai/integrations go.yml@v0.3.0, runs Go 1.27.2 and downloads no other,
+// so a go line above 1.27.2 fails there. The toolchain line sets the Go for everything else.
 go 1.27.1
+
+toolchain go1.27.5
 
 require (
 	github.com/qoryai/integrations v0.3.0
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.45.0
 )
 
 require (
