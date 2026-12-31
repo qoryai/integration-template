@@ -1,7 +1,7 @@
 module github.com/qoryai/integration-template
 
 // The shared CI, qoryai/integrations go.yml@v0.3.0, runs Go 1.27.2 and downloads no other,
-// so a go line above 1.27.2 fails there. The toolchain line sets the Go for everything else.
+// so a go line above 1.27.2 fails there. Elsewhere the toolchain line selects Go 1.27.5 or newer.
 go 1.27.1
 
 toolchain go1.27.5
